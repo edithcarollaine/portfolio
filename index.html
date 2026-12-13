@@ -47,17 +47,8 @@
           <a class="btn" href="https://www.linkedin.com/in/edith-carollaine" target="_blank" rel="noopener">LinkedIn</a>
         </div>
       </div>
-      <div class="hero-visual" aria-hidden="true">
-        <pre class="codigo"><span class="c-com"># api.py</span>
-<span class="c-kw">from</span> fastapi <span class="c-kw">import</span> FastAPI
-
-app = FastAPI()
-
-<span class="c-dec">@app.post</span>(<span class="c-str">"/reservas"</span>)
-<span class="c-kw">def</span> <span class="c-fn">reservar</span>(reserva: Reserva):
-    <span class="c-kw">if</span> conflito(reserva):
-        <span class="c-kw">raise</span> HTTPException(<span class="c-num">409</span>)
-    <span class="c-kw">return</span> salvar(reserva)</pre>
+      <div class="hero-visual">
+        <img src="foto.jpg" alt="Foto de Edith Carollaine" class="foto" width="600" height="600">
       </div>
     </section>
 
