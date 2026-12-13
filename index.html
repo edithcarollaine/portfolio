@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Edith Carollaine · Desenvolvedora back-end Python</title>
+  <meta name="description" content="Portfólio de Edith Carollaine: desenvolvedora back-end Python com experiência em suporte técnico. Projetos com FastAPI, Flask, Django, React e automação.">
+  <meta property="og:title" content="Edith Carollaine · Desenvolvedora back-end Python">
+  <meta property="og:description" content="Projetos com Python, FastAPI, Flask, Django e React, e ferramentas que criei no suporte técnico.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="topo">
+    <nav class="nav container" aria-label="Principal">
+      <a href="#inicio" class="logo">edith<span>.dev</span></a>
+      <button class="menu-btn" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+      <ul id="menu" class="menu">
+        <li><a href="#projetos">Projetos</a></li>
+        <li><a href="#suporte">Suporte &amp; automação</a></li>
+        <li><a href="#stack">Stack</a></li>
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#contato" class="menu-destaque">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="conteudo">
+    <!-- APRESENTAÇÃO -->
+    <section id="inicio" class="hero container">
+      <div class="hero-texto">
+        <p class="tag">Desenvolvedora back-end Python · Suporte técnico</p>
+        <h1>Edith Carollaine<br>Vila Sêca</h1>
+        <p class="lead">Desenvolvo APIs e aplicações web com Python, e no suporte técnico aprendi a resolver problemas na raiz: quando algo se repete, eu transformo em código.</p>
+        <p class="lead-menor">Formanda em Engenharia da Computação na UFPA, Campus Tucuruí.</p>
+        <div class="acoes">
+          <a class="btn btn-primario" href="#projetos">Ver projetos</a>
+          <a class="btn" href="https://github.com/edithcarollaine" target="_blank" rel="noopener">GitHub</a>
+          <a class="btn" href="https://www.linkedin.com/in/edith-carollaine" target="_blank" rel="noopener">LinkedIn</a>
+          <!-- Quando tiver o currículo: coloque curriculo.pdf na pasta do site e descomente a linha abaixo
+          <a class="btn" href="curriculo.pdf" target="_blank" rel="noopener">Currículo (PDF)</a>
+          -->
+        </div>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <!-- Quando tiver a foto: coloque foto.jpg na pasta do site e troque o bloco <pre> por:
+        <img src="foto.jpg" alt="" class="foto">
+        -->
+        <pre class="codigo"><span class="c-com"># api.py</span>
+<span class="c-kw">from</span> fastapi <span class="c-kw">import</span> FastAPI
+
+app = FastAPI()
+
+<span class="c-dec">@app.post</span>(<span class="c-str">"/reservas"</span>)
+<span class="c-kw">def</span> <span class="c-fn">reservar</span>(reserva: Reserva):
+    <span class="c-kw">if</span> conflito(reserva):
+        <span class="c-kw">raise</span> HTTPException(<span class="c-num">409</span>)
+    <span class="c-kw">return</span> salvar(reserva)</pre>
+      </div>
+    </section>
+
+    <!-- DESTAQUES -->
+    <section class="destaques container" aria-label="Destaques">
+      <div class="destaque">
+        <p class="destaque-num">Full stack</p>
+        <p>LabHub: API em FastAPI e frontend em React, do TCC ao GitHub</p>
+      </div>
+      <div class="destaque">
+        <p class="destaque-num">APIs REST</p>
+        <p>FastAPI, Flask e Django, com validação, arquitetura em camadas e testes</p>
+      </div>
+      <div class="destaque">
+        <p class="destaque-num">Automação</p>
+        <p>Ferramentas que criei no suporte para reduzir chamados recorrentes</p>
+      </div>
+    </section>
+
+    <!-- PROJETOS DE DESENVOLVIMENTO -->
+    <section id="projetos" class="secao container">
+      <div class="secao-titulo">
+        <p class="tag">01 / desenvolvimento</p>
+        <h2>Projetos</h2>
+        <p class="secao-sub">Aplicações web e APIs que construí, do banco de dados à interface.</p>
+      </div>
+
+      <article class="projeto projeto-principal">
+        <div class="projeto-visual" aria-hidden="true">
+          <div class="mock">
+            <div class="mock-barra"><span></span><span></span><span></span></div>
+            <div class="mock-corpo">
+              <div class="mock-lateral"><i></i><i></i><i></i><i></i></div>
+              <div class="mock-agenda">
+                <div class="mock-dias"><b>Seg</b><b>Ter</b><b>Qua</b><b>Qui</b><b>Sex</b></div>
+                <div class="mock-grade">
+                  <i class="o"></i><i></i><i class="o"></i><i></i><i></i>
+                  <i></i><i class="o"></i><i></i><i></i><i class="o"></i>
+                  <i class="o"></i><i></i><i></i><i class="o"></i><i></i>
+                  <i></i><i></i><i class="o"></i><i></i><i></i>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="projeto-info">
+          <p class="projeto-tipo">Projeto destaque · TCC · Full stack</p>
+          <h3>LabHub</h3>
+          <p>Sistema web de reserva de laboratórios e empréstimo de equipamentos da UFPA Tucuruí. Substituiu a agenda compartilhada e o livro de empréstimo por um sistema com login institucional.</p>
+          <ul class="lista">
+            <li>API REST em <strong>FastAPI</strong> com <strong>MongoDB</strong> e autenticação por <strong>JWT</strong> em cookie httpOnly</li>
+            <li>Login com <strong>Google</strong> restrito aos domínios da universidade, com perfil definido pelo e-mail</li>
+            <li>Bloqueio de reservas sobrepostas e controle de estoque pelo pico de uso simultâneo</li>
+            <li>Frontend em <strong>React</strong> e <strong>TypeScript</strong>, com painel administrativo e notificações</li>
+          </ul>
+          <ul class="chips">
+            <li>FastAPI</li><li>MongoDB</li><li>React</li><li>TypeScript</li><li>Vite</li><li>Tailwind</li>
+          </ul>
+          <div class="links">
+            <a href="https://github.com/edithcarollaine/labhub" target="_blank" rel="noopener">Ver código →</a>
+          </div>
+        </div>
+      </article>
+
+      <div class="grade-projetos">
+        <article class="projeto">
+          <p class="projeto-tipo">API REST · Back-end</p>
+          <h3>Gerador de etiquetas</h3>
+          <p>API em Flask que recebe o código de um produto e gera a etiqueta com código de barras Code128. Começou como um script único e foi reorganizada em camadas.</p>
+          <ul class="lista">
+            <li>Arquitetura em camadas: rotas, validação, views, controllers e drivers</li>
+            <li>Validação com Cerberus e erros tratados de forma centralizada (422)</li>
+            <li>Testes automatizados com pytest e mock</li>
+          </ul>
+          <ul class="chips"><li>Python</li><li>Flask</li><li>pytest</li><li>Cerberus</li></ul>
+          <div class="links"><a href="https://github.com/edithcarollaine/gerador-de-etiquetas" target="_blank" rel="noopener">Ver código →</a></div>
+        </article>
+
+        <article class="projeto">
+          <p class="projeto-tipo">Full stack · Em desenvolvimento</p>
+          <h3>Cardápio digital</h3>
+          <p>Cardápio para restaurantes em que o cliente escolhe comer no local ou levar e navega pelos produtos por categoria. Cada restaurante tem a própria página.</p>
+          <ul class="lista">
+            <li>Next.js com Server Components e rotas dinâmicas por restaurante</li>
+            <li>Modelagem com Prisma e PostgreSQL, com exclusão em cascata</li>
+            <li>Interface com Tailwind e shadcn/ui</li>
+          </ul>
+          <ul class="chips"><li>Next.js</li><li>TypeScript</li><li>Prisma</li><li>PostgreSQL</li></ul>
+          <div class="links"><a href="https://github.com/edithcarollaine/cardapio-digital-nextjs" target="_blank" rel="noopener">Ver código →</a></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- SUPORTE E AUTOMAÇÃO -->
+    <section id="suporte" class="secao container">
+      <div class="secao-titulo">
+        <p class="tag">02 / suporte &amp; automação</p>
+        <h2>Código que resolve problemas reais</h2>
+        <p class="secao-sub">No suporte técnico, quando um chamado se repete, eu procuro a causa e transformo a solução em ferramenta.</p>
+      </div>
+
+      <div class="grade-ferramentas">
+        <article class="ferramenta">
+          <h3>Calibrador de impressoras</h3>
+          <p>Impressoras de etiquetas desconfiguradas geravam chamados recorrentes. Agora o próprio usuário recalibra a impressora pela rede, com dois cliques.</p>
+          <ul class="chips"><li>Python</li><li>Tkinter</li><li>Sockets TCP</li><li>TSPL</li></ul>
+          <div class="links"><a href="https://github.com/edithcarollaine/ferramentas-suporte-ti/tree/main/calibrador-impressoras" target="_blank" rel="noopener">Ver código →</a></div>
+        </article>
+        <article class="ferramenta">
+          <h3>Autoclick para painéis web</h3>
+          <p>Painéis abertos o dia todo ficavam sem áudio até alguém interagir com a página. Um script simula a interação e mantém o som funcionando.</p>
+          <ul class="chips"><li>PowerShell</li><li>API do Windows</li><li>Batch</li></ul>
+          <div class="links"><a href="https://github.com/edithcarollaine/ferramentas-suporte-ti/tree/main/autoclick-paineis" target="_blank" rel="noopener">Ver código →</a></div>
+        </article>
+        <article class="ferramenta">
+          <h3>Windows Setup Tool</h3>
+          <p>Prepara uma máquina Windows nova: instala programas via winget, cria pastas padrão e configura variáveis de ambiente.</p>
+          <ul class="chips"><li>Python</li><li>Tkinter</li><li>winget</li></ul>
+          <div class="links"><a href="https://github.com/edithcarollaine/windows-setup-tool" target="_blank" rel="noopener">Ver código →</a></div>
+        </article>
+        <article class="ferramenta">
+          <h3>Automações de escritório</h3>
+          <p>Cadastros a partir de planilhas, certificados gerados em lote e coleta de dados da web direto para o Excel.</p>
+          <ul class="chips"><li>Python</li><li>openpyxl</li><li>Selenium</li><li>Pillow</li></ul>
+          <div class="links"><a href="https://github.com/edithcarollaine/automacoes-python" target="_blank" rel="noopener">Ver código →</a></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- STACK -->
+    <section id="stack" class="secao container">
+      <div class="secao-titulo">
+        <p class="tag">03 / stack</p>
+        <h2>Tecnologias</h2>
+      </div>
+      <div class="grade-stack">
+        <div class="stack-bloco">
+          <h3>Back-end</h3>
+          <ul class="chips"><li>Python</li><li>FastAPI</li><li>Flask</li><li>Django</li><li>APIs REST</li><li>JWT</li></ul>
+        </div>
+        <div class="stack-bloco">
+          <h3>Banco de dados</h3>
+          <ul class="chips"><li>MongoDB</li><li>PostgreSQL</li><li>SQLite</li><li>SQL</li><li>Prisma</li><li>SQLAlchemy</li></ul>
+        </div>
+        <div class="stack-bloco">
+          <h3>Front-end</h3>
+          <ul class="chips"><li>React</li><li>TypeScript</li><li>Next.js</li><li>Tailwind CSS</li><li>HTML</li><li>CSS</li></ul>
+        </div>
+        <div class="stack-bloco">
+          <h3>Suporte &amp; automação</h3>
+          <ul class="chips"><li>Windows</li><li>Active Directory</li><li>PowerShell</li><li>Selenium</li><li>n8n</li></ul>
+        </div>
+        <div class="stack-bloco">
+          <h3>Ferramentas</h3>
+          <ul class="chips"><li>Git</li><li>GitHub</li><li>pytest</li><li>Vite</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- SOBRE -->
+    <section id="sobre" class="secao container sobre">
+      <div class="secao-titulo">
+        <p class="tag">04 / sobre</p>
+        <h2>Trajetória</h2>
+      </div>
+      <ol class="linha-tempo">
+        <li>
+          <span class="quando">Agora</span>
+          <div>
+            <p class="oque">Suporte técnico remoto e presencial em empresa de grande porte</p>
+            <p class="detalhe">Atendimento de chamados, gestão de usuários e acessos no Active Directory e desenvolvimento de automações para problemas recorrentes.</p>
+          </div>
+        </li>
+        <li>
+          <span class="quando">Estudando</span>
+          <div>
+            <p class="oque">Django REST Framework e automações com n8n e agentes de IA</p>
+          </div>
+        </li>
+        <li>
+          <span class="quando">Graduação</span>
+          <div>
+            <p class="oque">Engenharia da Computação · UFPA, Campus Tucuruí</p>
+            <p class="detalhe">TCC: LabHub, sistema de reserva de laboratórios e equipamentos. Preparando o pré-projeto para o mestrado do PPCA.</p>
+          </div>
+        </li>
+        <li>
+          <span class="quando">Monitoria</span>
+          <div>
+            <p class="oque">Laboratórios de hardware e software da UFPA</p>
+            <p class="detalhe">Foi onde vi de perto o problema que o LabHub resolve.</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- CONTATO -->
+    <section id="contato" class="contato container">
+      <div>
+        <h2>Vamos conversar?</h2>
+        <p>Aberta a oportunidades como desenvolvedora back-end e em suporte técnico.</p>
+      </div>
+      <div class="acoes">
+        <a class="btn btn-primario" href="https://www.linkedin.com/in/edith-carollaine" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn" href="https://github.com/edithcarollaine" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape container">
+    <p>© <span id="ano">2026</span> Edith Carollaine Vila Sêca</p>
+    <a href="#inicio">Voltar ao topo ↑</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
