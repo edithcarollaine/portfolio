@@ -21,13 +21,6 @@ Abra o `index.html` no navegador, ou sirva a pasta:
 python -m http.server 8000
 ```
 
-## Atualizar
-
-- **Foto:** coloque `foto.jpg` na pasta e siga o comentário dentro de `.hero-visual` no `index.html`.
-- **Currículo:** coloque `curriculo.pdf` na pasta e descomente o botão "Currículo (PDF)".
-
-Cada push na branch `main` publica a nova versão na Vercel automaticamente.
-
 ## Licença
 
 Distribuído sob a licença MIT. Veja o arquivo [LICENSE](LICENSE).
